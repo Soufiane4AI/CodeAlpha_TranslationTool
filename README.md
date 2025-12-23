@@ -1,2 +1,2 @@
-# CodeAlpha_TranslationTool
+# TranslationTool
 Interactive language translation tool for +25 languages 
